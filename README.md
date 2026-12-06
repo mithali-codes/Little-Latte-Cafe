@@ -34,7 +34,7 @@ A Pinterest-inspired aesthetic coffee shop website built using HTML, CSS and Jav
 
 ## 👩‍💻 Created By
 
-Your Name
+Mithali raj
 
 ## 📌 Project Type
 
